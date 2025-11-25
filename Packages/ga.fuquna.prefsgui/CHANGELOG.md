@@ -109,6 +109,29 @@
 # PrefsGUI
 Accessors and GUIs for persistent preference values using JSON file
 
+## [3.8.0](https://github.com/MaiKuraki/PrefsGUI/compare/ga.fuquna.prefsgui-v3.7.0...ga.fuquna.prefsgui-v3.8.0) (2025-11-25)
+
+
+### Features
+
+* -prefsgui-file-name, -prefsgui-folder-path arguments to change file path ([b53c33a](https://github.com/MaiKuraki/PrefsGUI/commit/b53c33a677a5508174f8ebd6e74e2d336ba1e391))
+* add PrefsIPAddressAndPort. PrefsIPEndPoint is now obsolete. ([2c8b203](https://github.com/MaiKuraki/PrefsGUI/commit/2c8b2039b41fc03ed29444e2181a9c70715a197b))
+* add PrefsParam.onRegisterPrefsParam event ([d91a48d](https://github.com/MaiKuraki/PrefsGUI/commit/d91a48d17033be8f3fb46122695846b820bedffa))
+
+
+### Bug Fixes
+
+* Add keywords to package.json to get hits in npmjs search ([d5fbdbb](https://github.com/MaiKuraki/PrefsGUI/commit/d5fbdbb4ee5311d55333ef5ab7b070795e95048b))
+* Deleted Debug.Log() from development because it was still there. ([77b3102](https://github.com/MaiKuraki/PrefsGUI/commit/77b31026e0fc2942aa999db2b2f038633c6467c7))
+* Error in copy and paste menu when right-clicking on PrefsList ([3daad89](https://github.com/MaiKuraki/PrefsGUI/commit/3daad892673c4807f551cb73dd791f54da9f4fc3))
+* PrefsList and PrefsDictionary: When the default button of an element is pressed, the element with defaultValue is referred to. ([c2891fc](https://github.com/MaiKuraki/PrefsGUI/commit/c2891fc8b27faa54758aadd55a14b7e9e4a2bbe4))
+* Temporary variables in Prefs are reset when the Editor's PlayModeState changes. ([6b14d9c](https://github.com/MaiKuraki/PrefsGUI/commit/6b14d9c00bc26de6d932599b2eb367f93787fc89))
+
+
+### Performance Improvements
+
+* Improved multicast delegate allocation for sync ([1622127](https://github.com/MaiKuraki/PrefsGUI/commit/1622127d9116e23f662d1304aaa2583a0e12c5cf))
+
 ## [3.2.4] - 2022.10.11
 ### Added
 MaterialPropertySerializer now also holds the description

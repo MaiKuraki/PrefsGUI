@@ -1,5 +1,26 @@
 # Changelog
 
+## [1.5.0](https://github.com/MaiKuraki/PrefsGUI/compare/ga.fuquna.prefsgui.rosettaui-v1.4.0...ga.fuquna.prefsgui.rosettaui-v1.5.0) (2025-11-25)
+
+
+### Features
+
+* add PrefsIPAddressAndPort. PrefsIPEndPoint is now obsolete. ([2c8b203](https://github.com/MaiKuraki/PrefsGUI/commit/2c8b2039b41fc03ed29444e2181a9c70715a197b))
+* **deps:** upgrade RosettaUI to 2.0.0 with updated PrefsListBase.CreateElement() signatures ([09b2741](https://github.com/MaiKuraki/PrefsGUI/commit/09b2741813d160fb0619c03d5610210748fe8360))
+
+
+### Bug Fixes
+
+* (package): Update versions of dependent packages to the latest version ([9bfc1de](https://github.com/MaiKuraki/PrefsGUI/commit/9bfc1dee14077609bf8894f73ad6281525df2b15))
+* Add keywords to package.json to get hits in npmjs search ([4008619](https://github.com/MaiKuraki/PrefsGUI/commit/40086197cbde7df024cb74d8c1809adaf92c2f78))
+* **package:** prefsgui 3.6.1 ([7483960](https://github.com/MaiKuraki/PrefsGUI/commit/74839606f813f9c66d114aeafa021cc2c058466b))
+
+
+### Performance Improvements
+
+* refine PrefsGUIEditorWindowRosettaUI ([7e6bb83](https://github.com/MaiKuraki/PrefsGUI/commit/7e6bb834bb434812cdb32b52cf4d415175604530))
+* refine SetCurrentToDefaultWindowRosettaUI ([c301514](https://github.com/MaiKuraki/PrefsGUI/commit/c30151439e20ddf55d9005df0e2444b6b3f503a8))
+
 ## [1.4.0](https://github.com/fuqunaga/PrefsGUI/compare/ga.fuquna.prefsgui.rosettaui-v1.3.2...ga.fuquna.prefsgui.rosettaui-v1.4.0) (2025-11-04)
 
 
